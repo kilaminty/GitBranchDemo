@@ -1,5 +1,10 @@
 # Hello World
 
+# WorkFlows
+
+Standard Commit process
+ edit file(s) -> add to stage -> commit
+
 ## Commands
 
 ```
@@ -12,5 +17,3 @@ git checkout -b             # creates and checkout
 git status                  # I'm lost, I need an adult lol
 
 ```
-
-always save before commiting
